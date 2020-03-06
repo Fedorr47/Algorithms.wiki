@@ -1,6 +1,7 @@
 Welcome to the Algorithms wiki!
 
 * need change Bfs to 
+{code}
 vector<int> bfs(vector<int>& visited, vector<vector<unsigned>> vertexs)
 {
 	queue<int> bfs_queue;
@@ -31,3 +32,4 @@ vector<int> bfs(vector<int>& visited, vector<vector<unsigned>> vertexs)
 	}
 	return mark;
 }
+{code}
